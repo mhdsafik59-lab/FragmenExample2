@@ -1,0 +1,17 @@
+<resources>
+    <string-array name="book_titles">
+        <item>Belajar Android Dasar</item>
+        <item>Kotlin untuk Pemula</item>
+        <item>Fragment di Android</item>
+        <item>ConstraintLayout dan UI</item>
+        <item>RecyclerView dan Adapter</item>
+    </string-array>
+
+    <string-array name="book_descriptions">
+        <item>Dasar-dasar pengembangan aplikasi Android dengan Kotlin.</item>
+        <item>Panduan lengkap untuk memahami bahasa Kotlin.</item>
+        <item>Mempelajari penggunaan Fragment secara statis dan dinamis.</item>
+        <item>Membuat layout responsif dengan ConstraintLayout.</item>
+        <item>Menampilkan data dalam daftar menggunakan RecyclerView.</item>
+    </string-array>
+</resources>
